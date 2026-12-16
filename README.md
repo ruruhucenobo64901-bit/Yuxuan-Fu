@@ -13,7 +13,7 @@ class YuxuanFu:
         self.major = "Computer Science & Technology"
         self.location = "Wuhan, Hubei"
         self.focus = ["Backend Development", "AI Agent Workflows", "System Design"]
-        self.currently_building = "Multi-turn Qwen Conversational Backend (FastAPI + LangChain)"
+        self.currently_building = "Multi-turn Qwen Backend (FastAPI + LangChain)"
         self.side_quests = [
             "🏃‍♀️ Track & Field (800m & Long Jump)",
             "🎬 Video Editing & Post-Production (DaVinci Resolve)",
