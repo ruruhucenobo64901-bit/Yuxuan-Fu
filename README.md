@@ -19,7 +19,7 @@
 
 ### 👩‍💻 About Me
 
-*I am a sophomore majoring in **Computer Science & Technology** based in **Wuhan, China**, focusing on **Backend Development** and **LLM Agent Workflows**. Currently building a multi-turn Qwen conversational AI service with FastAPI & LangChain, and preparing for the **Lanqiao Cup (Java Track)**. Outside of coding, I'm into 800m/long jump track & field, DaVinci Resolve video editing, and fiction reading.*
+*I am a sophomore majoring in **Computer Science & Technology** based in **Wuhan, China**, focusing on **Backend Development** and **LLM Agent Workflows**. Currently building a multi-turn Qwen conversational AI service with FastAPI & LangChain. Outside of coding, I'm into 800m/long jump track & field, DaVinci Resolve video editing, and fiction reading.*
 
 ---
 
