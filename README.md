@@ -8,14 +8,13 @@
 
 ```python
 class Me:
-    role = "CS Undergraduate & AI Agent Explorer"
+    role = "CS Undergrad · AI Agent Explorer"
     based_in = "localhost:8080"
-    main_quests = ["Backend Architecture", "LLM & Agent Workflows", "Clean Code"]
+    focus = ["Backend", "LLM Agents", "Clean Code"]
 
     tech_inventory = {
-        "languages": ["Python", "Java", "HTML/CSS", "SQL"],
-        "frameworks": ["FastAPI", "LangChain"],
-        "database": ["MySQL 8.0"],
+        "languages": ["Python", "Java", "HTML/CSS"],
+        "stack": ["FastAPI", "LangChain", "MySQL"],
         "editors": ["VS Code", "IntelliJ IDEA"],
     }
 
@@ -26,4 +25,4 @@ class Me:
     ]
 
     def current_mood(self) -> str:
-        return "Debugging reality, one commit at a time ✨"
+        return "Debugging reality, 1 commit at a time ✨"
